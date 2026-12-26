@@ -21,6 +21,10 @@ You only need 4 jumper wires to connect the **HLK-LD2451** radar module to the U
 | **TX** | **RXD** (bottom header) | Cross TX to RX |
 | **RX** | **TXD** (bottom header) | Cross RX to TX |
 
+![USB-to-serial converter back mount](20261225_174300.jpg)
+
+![USB-to-serial converter front mount](20261225_174310.jpg)
+
 ### Pins to Leave Disconnected
 * **On the LD2451:** Leave **OT1** and **OT2** unconnected (these are optional 3.3V GPIO status pins).
 * **On the USB Converter:** Leave **3.3V**, **RTS**, and **CTS** on the bottom row unconnected. Do **not** power the radar's VIN pin from the converter's 3.3V pin, or it won't boot properly.
