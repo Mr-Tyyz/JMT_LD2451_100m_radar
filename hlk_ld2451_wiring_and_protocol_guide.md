@@ -8,6 +8,10 @@ This guide covers connecting the **HLK-LD2451** radar module to a USB-to-TTL ser
 
 You only need 4 jumper wires to connect the **HLK-LD2451** radar module to the USB-to-TTL serial converter. The radar module requires a 5V power supply, while its serial data lines operate at 3.3V logic, matching the converter's bottom header.
 
+![HLK-LD2451 radar module](JMT_LD2451.jpg)
+
+![USB-to-serial converter](USB_to_Serial_xconvtr.jpg)
+
 ### Wire-Up List
 
 | Radar Module (LD2451) | USB-to-TTL Converter | Notes |
